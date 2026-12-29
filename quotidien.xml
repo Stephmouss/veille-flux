@@ -6,6 +6,16 @@
     <description>Synthèse quotidienne des trouvailles pertinentes.</description>
     <language>fr-FR</language>
     <item>
+      <title>Veille ciblée — quotidien — 29/12/2026</title>
+      <link>https://stephmouss.github.io/veille-flux/quotidien.xml</link>
+      <guid isPermaLink="false">daily:2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 22:06:11 +0000</pubDate>
+      <description>&lt;p&gt;1 élément(s) retenu(s) par la veille quotidienne.&lt;/p&gt;
+&lt;h2&gt;Apple OS — découvertes techniques&lt;/h2&gt;&lt;ol&gt;
+&lt;li&gt;&lt;p&gt;&lt;strong&gt;PR #86773 — [Canvas filters] Enable Canvas filters by default&lt;/strong&gt;&lt;br&gt;Activation par défaut. Changement proposé dans WebKit.&lt;br&gt;Concerne : Plateforme non précisée dans la PR&lt;br&gt;&lt;a href="https://github.com/WebKit/WebKit/pull/86773"&gt;Source : WebKit&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;
+&lt;/ol&gt;</description>
+    </item>
+    <item>
       <title>Veille ciblée — quotidien — 28/12/2026</title>
       <link>https://stephmouss.github.io/veille-flux/quotidien.xml</link>
       <guid isPermaLink="false">daily:2026-12-28</guid>
@@ -797,20 +807,6 @@
 &lt;li&gt;&lt;p&gt;&lt;a href="https://github.com/WebKit/WebKit/pull/80123"&gt;&lt;strong&gt;PR #80123 — Support WebXR in additional configurations&lt;/strong&gt;&lt;/a&gt;&lt;br&gt;WebKit · score 7/15 · confiance élevée&lt;br&gt;&lt;em&gt;Nouvel élément. Pull request, état : open Signaux : apple, apple_internal_sdk.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;#### 7509b6651be9a477504e9fa1cf7afc88c0694572 Support WebXR in additional configurations https://bugs.webkit.org/show_bug.cgi?id=330668 rdar://192214934 Reviewed by NOBODY (OOPS!). Remove some internal guards and allow WebXR to be used outside of Safari on visionOS * Source/WTF/wtf/PlatformEnableCocoa.h: * Source/WebKit/Platform/spi/Cocoa/Modules/CompositorServices_SPI/CompositorServicesSPI.h: Copied from Source/WebKit/WebKitSwift/WebXR/WKWebXRImmersiveSpaceHost.h. * Source/WebKit/Platform/spi/Cocoa/Modules/CompositorServices_SPI/module.modulemap: Added. * Source/WebKit/PlatformCocoa.cmake: * Source/WebKit/UIProcess/API/APIUIClient.h: (API::U&lt;/p&gt;&lt;/li&gt;
 &lt;/ol&gt;</description>
     </item>
-    <item>
-      <title>Veille ciblée — quotidien — 07/11/2026</title>
-      <link>https://stephmouss.github.io/veille-flux/quotidien.xml</link>
-      <guid isPermaLink="false">daily:2026-11-07</guid>
-      <pubDate>Sat, 07 Nov 2026 11:49:43 +0000</pubDate>
-      <description>&lt;p&gt;3 élément(s) retenu(s) par la veille quotidienne.&lt;/p&gt;
-&lt;h2&gt;Certifications&lt;/h2&gt;&lt;ol&gt;
-&lt;li&gt;&lt;p&gt;&lt;a href="https://api.cert.wi-fi.org/api/certificate/download/public?variantId=150481"&gt;&lt;strong&gt;Sagemcom Broadband SAS — VSB3963 Gen (VSB3963)&lt;/strong&gt;&lt;/a&gt;&lt;br&gt;Wi-Fi Alliance — Product Finder · score 8/15 · confiance élevée&lt;br&gt;&lt;em&gt;Nouvel élément. Certificat individuel de la Wi-Fi Alliance Signaux : sagemcom, certification, certified.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Fabricant : Sagemcom Broadband SAS · Produit : VSB3963 Gen · Numéro de modèle : VSB3963 · Certificat : WFA142379 · Date de certification : 2026-11-06 · Fonctions : Protected Management Frames, Wi-Fi Agile Multiband™, Wi-Fi CERTIFIED 6®, Wi-Fi CERTIFIED™ ac, Wi-Fi CERTIFIED™ n, Wi-Fi Enhanced Open™, WMM®, WPA2™-Personal, WPA3™-Personal, Wi-Fi CERTIFIED™ a, Wi-Fi CERTIFIED™ b, Wi-Fi CERTIFIED™ g, 2.4 GHz Spectrum Capabilities, 5 GHz Spectrum Capabilities, 6 GHz Spectrum Capabilities, Wi-Fi CERTIFIED 7™&lt;/p&gt;&lt;/li&gt;
-&lt;/ol&gt;
-&lt;h2&gt;Apple OS — découvertes techniques&lt;/h2&gt;&lt;ol&gt;
-&lt;li&gt;&lt;p&gt;&lt;a href="https://github.com/WebKit/WebKit/pull/79809"&gt;&lt;strong&gt;PR #79809 — Use ASCIILiteral for static constexpr names on DisplayListItems&lt;/strong&gt;&lt;/a&gt;&lt;br&gt;WebKit · score 5/15 · confiance élevée&lt;br&gt;&lt;em&gt;Élément modifié. Pull request, état : closed Signaux : transparency.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;#### 3e90f7f74579becbe5c11472dadaeef48aac1ac1 Use ASCIILiteral for static constexpr names on DisplayListItems https://bugs.webkit.org/show_bug.cgi?id=330347 Reviewed by Anne van Kesteren. Replace uses of const char* on DisplayList items. * Source/WebCore/platform/graphics/displaylists/DisplayListItems.h: Canonical link: https://commits.webkit.org/326006@main https://github.com/WebKit/WebKit/commit/8af85a34ec6663e474564742a5c915930dbfc5bf | Misc | iOS, visionOS, tvOS &amp;amp; watchOS | macOS | Linux | Windows | | ----- | ---------------------- | ------- | ----- | --------- | | [✅ 🧪 style](https://ews-build.webkit.org/#/builders/38/builds/201943 &amp;quot;Pass&lt;/p&gt;&lt;/li&gt;
-&lt;li&gt;&lt;p&gt;&lt;a href="https://github.com/WebKit/WebKit/pull/79898"&gt;&lt;strong&gt;PR #79898 — CG: Color font glyphs with a shadow ignore the context alpha when rendered through a display list&lt;/strong&gt;&lt;/a&gt;&lt;br&gt;WebKit · score 5/15 · confiance élevée&lt;br&gt;&lt;em&gt;Élément modifié. Pull request, état : closed Signaux : transparency.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;#### ff77ff95a2e470c383e2b87fb1c78ee6a8c97caf CG: Color font glyphs with a shadow ignore the context alpha when rendered through a display list https://bugs.webkit.org/show_bug.cgi?id=330431 rdar://192039073 Reviewed by Mike Wyrzykowski. DrawGlyphsRecorder draws the glyphs to its CGContextDelegate context, and records the Core Text drawing callbacks to the owner context. The alpha of the owner context was not set to the delegate context, so its alpha was always 1. When a shadow is set, Core Text draws a multi-layer color glyph into a transparency layer, so that the shadow is drawn for the whole glyph. Core Text passes the context alpha as the&lt;/p&gt;&lt;/li&gt;
-&lt;/ol&gt;</description>
-    </item>
-    <lastBuildDate>Mon, 28 Dec 2026 14:18:53 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 22:06:11 +0000</lastBuildDate>
   </channel>
 </rss>
