@@ -763,6 +763,6 @@
 &lt;li&gt;&lt;p&gt;&lt;a href="https://github.com/WebKit/WebKit/pull/80783"&gt;&lt;strong&gt;PR #80783 — [Site Isolation] Send app lifecycle and visibility propagation events to subframe processes&lt;/strong&gt;&lt;/a&gt;&lt;br&gt;WebKit · score 9/15 · confiance élevée&lt;br&gt;&lt;em&gt;Nouvel élément. Pull request, état : open Signaux : ios_tba, mac_tba, xros_tba, wk_ios_tba, wk_mac_tba, wk_xros_tba.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;#### 6569062b71a292243d3dc8b64773761fd8c620a3 [Site Isolation] Send app lifecycle and visibility propagation events to subframe processes https://bugs.webkit.org/show_bug.cgi?id=331405 rdar://192648412 Reviewed by NOBODY (OOPS!). - WebPageProxy only sent application lifecycle messages (ApplicationDidEnterBackground, ApplicationWillEnterForeground, ApplicationWillResignActive, ApplicationDidBecomeActive, ApplicationDidFinishSnapshottingAfterEnteringBackground, and the media variants) to the main frame process. This is necessary for layer tree freezing and media session state updates to work while backgrounded. Send these state updates to subfr&lt;/p&gt;&lt;/li&gt;
 &lt;/ol&gt;</description>
     </item>
-    <lastBuildDate>Fri, 01 Jan 2027 11:08:59 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 10:26:08 +0000</lastBuildDate>
   </channel>
 </rss>
